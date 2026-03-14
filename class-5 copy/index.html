@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="A simple HTML boilerplate." />
+
+    <title>Class 5</title>
+
+    <!-- STYLESHEET LIVES HERE -->
+    <script src="main.js"></script>
+
+    <link rel="stylesheet" href="styles.css" />
+      
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playwrite+NZ+Basic+Guides&display=swap" rel="stylesheet">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <h1 id="time" class= "work-sans time", sans-serif>
+        7:30
+      </h1>
+
+
+    <main class="main-content">
+        <h2 class="work-sans" sans-serif >
+            Alarm
+        </h2>
+        <section>
+          <div id="time"></div>
+          <button id="snooze-button" class="snooze-button animate-animated">
+              Snooze
+          </button>
+        </section>
+        
+        <section>
+          <button id="click-button" class="cta-button animate__animated" >
+            <span class="slider-circle">
+               <img src="right-arrow.png" alt="arrow"/>
+            </span>
+              Slide to Stop
+          </button>
+          
+        </section>
+    </main>
+
+    <footer>
+      <small>&copy; <span id="year"></span></small>
+    </footer>
+
+    <script>
+      // Optional: set current year
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
